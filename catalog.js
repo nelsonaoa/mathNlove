@@ -62,6 +62,12 @@ const ggbCatalog = [
         note: "高中學到的根與係數的關係，其實是韋達發明的公式，想不到在某些奇妙的影片中會出現，真是受用無窮！"
     },
     {
+        tags:["多項式"],
+        title: "拋物線乘法計算機",
+        file: "parabolax.ggb",
+        note: "有一種小學教具，將線綁在拋物線的兩端，再看這條線在對稱軸上的刻度，就可以算出九九乘法，非常神奇！你能證明其中的奧妙嗎？"
+    },
+    {
         tags:["數論"],
         title: "訊息數值化與進位制",
         youtube:"https://www.youtube.com/watch?v=_k-GF1GAHHI",
