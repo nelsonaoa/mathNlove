@@ -44,6 +44,18 @@ const ggbCatalog = [
         note: "算術平均數會大於或等於幾何平均數，如果在半圓內畫圖會相當明顯。"
     },
     {
+        tags:["幾何與代數"],
+        title: "絕對值的和(自學版)",
+        file: "sum_abs_s.ggb",
+        note: "絕對值可以視為數線上的距離，如果有多個絕對值的和，要怎麼找出最小值？<br>點選播放按鈕可進行導讀。"
+    },
+    {
+        tags:["幾何與代數"],
+        title: "絕對值的和(演示版)",
+        file: "sum_abs_t.ggb",
+        note: "絕對值可以視為數線上的距離，如果有多個絕對值的和，要怎麼找出最小值？"
+    },
+    {
         tags:["多項式"],
         title: "韋達公式",
         youtube:"https://www.youtube.com/watch?v=OuqGT5G2_jA",
