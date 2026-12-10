@@ -2,92 +2,102 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=buffon</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=MonteCarlo</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=Archimedes</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=SampleVariance</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=confidence</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nelsonaoa.github.io/mathNlove/?open=AMGMs</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nelsonaoa.github.io/mathNlove/?open=AMGMt</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=%E9%9F%8B%E9%81%94%E5%85%AC%E5%BC%8F</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=%E8%A8%8A%E6%81%AF%E6%95%B8%E5%80%BC%E5%8C%96%E8%88%87%E9%80%B2%E4%BD%8D%E5%88%B6</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=polarcurve</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=map</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=%E9%AB%98%E9%9A%8E%E6%96%B9%E5%A1%8A%E5%B0%8D%E9%82%8A%E4%BA%A4%E6%8F%9B</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=%E9%AB%98%E9%9A%8E%E6%96%B9%E5%A1%8A%E5%96%AE%E9%82%8A%E7%BF%BB%E8%BD%89</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=cube</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=%E5%9C%A8%E6%A9%A2%E5%9C%93%E7%9A%84%E7%84%A6%E9%BB%9E%E5%91%BC%E5%96%8A%E6%84%9B</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=kidney</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=%E6%9C%83%E8%BD%89%E5%BD%8E%E7%9A%84%E7%9B%B4%E7%B7%9A</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=Helicon%EF%BC%9A%E8%9E%BA%E6%97%8B%E8%88%87%E6%9D%BE%E6%9E%9C%E8%81%AF%E6%83%B3%E5%87%BA%E7%9A%84%E7%8E%A9%E5%85%B7</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nelsonaoa.github.io/mathNlove/?open=%E5%A6%82%E6%9E%9C%E5%9C%B0%E5%BF%83%E8%AA%AA%E6%98%AF%E6%AD%A3%E7%A2%BA%E7%9A%84%EF%BC%8C%E5%A4%AA%E9%99%BD%E7%B3%BB%E9%95%B7%E4%BB%80%E9%BA%BC%E6%A8%A3%E5%AD%90%EF%BC%9F</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
