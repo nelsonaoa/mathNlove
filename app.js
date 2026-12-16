@@ -100,13 +100,18 @@ async function detectGgbSize(filePath)
 function renderCards(filterTag = 'all')
 {
     simGrid.innerHTML = '';
+
     const filtered = filterTag === 'all'
         ? ggbCatalog
         : ggbCatalog.filter(item => getItemTags(item).includes(filterTag));
 
     filtered.forEach(item => {
-        const card = document.createElement('div');
+        const slug = getItemSlug(item);
+
+        const card = document.createElement('a');
         card.className = 'sim-card';
+        card.href = `?open=${encodeURIComponent(slug)}`;
+
         const tagsHtml = getItemTags(item)
             .map(tag => `<span class="unit-badge"># ${tag}</span>`)
             .join('');
@@ -123,10 +128,15 @@ function renderCards(filterTag = 'all')
             </div>
         `;
 
-        card.addEventListener('click', () => openGgbModal(item));
+        card.addEventListener('click', (event) => {
+            event.preventDefault();
+            openGgbModal(item);
+        });
+
         simGrid.appendChild(card);
     });
 }
+
 
 // 輔助函式：將一般 YouTube 網址轉成 embed 嵌入網址
 function getYoutubeEmbedUrl(url)
